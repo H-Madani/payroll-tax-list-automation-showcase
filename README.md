@@ -1,86 +1,38 @@
 # Payroll Tax List Automation
 
-> **Portfolio showcase only. Source code and production data are not included.**
+A Windows workflow that **prepares and validates payroll-tax files, reconciles portal errors against an Excel export, and gives the operator a review workbook** for the records that need attention.
 
-![Illustrative hero showing the payroll-tax automation stages with synthetic data](visual-hero.svg)
+[See the workflow](#workflow) · [Preview the review workbook](#review-workbook) · [Open the synthetic walkthrough](guide-workflow.md)
 
-*Illustrative mockup — Synthetic data. A portfolio-level view of the verified workflow, not a production screenshot.*
+![Four-stage payroll-tax workflow: prepare files, monitor processing, reconcile exceptions, and review](visual-hero.svg)
 
-## One-minute summary
+*Illustrative mockup with synthetic data, not a production screenshot.*
 
-Monthly payroll-tax preparation can require repeated navigation between an ERP export, two generated text-file packages, a browser-based filing portal, processing-status pages, error tables, and employee master-data forms. This Windows automation coordinates those repeatable steps while preserving explicit human checkpoints around authentication, employee registration, and destructive actions.
+## The problem
 
-The tool collects a reporting period, prepares and verifies two payroll files, extracts the downloaded archives without renaming their contents, uploads the files to the filing workflow, polls the processing status, reads file-level errors, and reconciles missing employee references against an Excel export. It then produces a review workbook with matched employees and an error-control sheet. When employee records must be added, the tool pre-fills the form, but a person must review and submit each record.
+Preparing a monthly payroll-tax list means moving between a source-system export, a filing portal, and employee records. When the portal flags a record, the operator has to find the corresponding source row before deciding what to fix. The automation handles that repeatable work while leaving those decisions with the operator.
 
-The deliverables are the prepared payroll text files, a timestamped reconciliation workbook, technical error logs, and a guided review loop. The automation does **not** make a legal-compliance claim, calculate tax rules, or eliminate the need for an authorized user to review the data and approve consequential actions.
+## Workflow
 
-## Preparation versus formal submission
+1. **Prepare the files.** Validate the reporting period, download both archive packages, and check that each is intact before extracting the payroll files.
+2. **Process and monitor.** After the operator signs in, populate the portal form, attach the files, and monitor processing status.
+3. **Reconcile the errors.** Read the paginated results, match employee references against the Excel export, and flag missing or ambiguous matches.
+4. **Review before acting.** Validate required dates before pre-filling records. The operator reviews and registers each employee record; deleting a list for a retry requires explicit confirmation.
 
-| Boundary | What the automation does | What this showcase claims |
-|---|---|---|
-| File preparation | Selects the reporting period, creates two source-system file packages, verifies the downloads, checks ZIP integrity and path safety, and extracts files without renaming them. | Confirmed from the local implementation. |
-| Portal upload and submit action | Populates the list form, attaches both files, and contains a step that triggers the portal’s submission action. | The action exists in code. This showcase does **not** claim a successful official filing, legal acceptance, or regulatory compliance. |
-| Employee registration | Pre-fills new-employee forms from reconciled data. | Human review and the final registration click remain mandatory. |
-| Deletion and retry | Can remove a processed list before another upload cycle. | Permanent deletion requires the user to type `DELETE`; it is not silent or automatic. |
+![Diagram showing file validation, operator sign-in, portal processing, Excel reconciliation, and human review](visual-workflow.svg)
 
-## Verified workflow
+## Review workbook
 
-![Illustrative workflow diagram using synthetic labels](visual-workflow.svg)
+The workbook separates matched source rows from exceptions that need investigation. In the example below, one synthetic record is ready for review, one has a missing date, and one has no corresponding source row. The automation does not silently correct any of them.
 
-*Illustrative diagram — Synthetic data. The sequence reflects confirmed code paths; live portal screens are intentionally omitted.*
+![Synthetic workbook preview with New Employees and Error Control sheets](visual-output-preview.svg)
 
-1. **Collect run parameters** — reporting year, month, source-system report date, and journal date are format-checked.
-2. **Prepare the two files** — the browser automation selects the configured file structures, filters employee rows, downloads both archives, verifies non-empty results, and extracts their contents.
-3. **Authenticate with human involvement** — sign-in factors, CAPTCHA, and OTP entry are left to the authorized user.
-4. **Populate the filing form** — period, unit, registration method, files, and the available date field are populated before the submit action.
-5. **Monitor processing** — the list status is checked at three-minute intervals until it leaves the processing states.
-6. **Inspect WH errors** — paginated error rows are read, repeated pages are detected, and synthetic employee references are collected for reconciliation.
-7. **Build a review workbook** — the error references are matched against an ERP Excel export; the tool creates translated equivalents of **New Employees** and **Error Control** sheets.
-8. **Review employee forms** — the tool validates required date formats and pre-fills employee fields. A person reviews and clicks Register, then explicitly advances the loop.
-9. **Retry only with confirmation** — if needed, deleting the processed list requires `DELETE`, after which the upload-and-check cycle can run again.
+![Synthetic validation examples: ready for review, missing date, and no source match](visual-error-control.svg)
 
-## Outputs
+[Walk through the example with fictional records](guide-workflow.md).
 
-![Illustrative workbook preview showing matched and unmatched synthetic records](visual-output-preview.svg)
+## Scope and evidence
 
-*Illustrative mockup — Synthetic data. Column labels are translated for portfolio readability.*
+The reviewed local implementation uses **Python**, **Playwright**, and **openpyxl** for the workflow, browser steps, and Excel output. It includes a step that triggers the portal’s submission action; this case study does **not** show a successful official filing or claim tax calculation, legal compliance, or unattended operation.
 
-- Two extracted payroll text files whose internal names and extensions are preserved.
-- A timestamped Excel workbook containing:
-  - matched employee rows copied from the source export;
-  - the list reference, error-page reference, and repetition count;
-  - a control sheet marking matched, unmatched, or multiple-match results.
-- Timestamped technical logs when a component or workflow step fails.
-- A browser-based human review loop for employee records.
-
-## Guardrails and validation
-
-![Illustrative validation panel with synthetic employee references](visual-error-control.svg)
-
-*Illustrative mockup — Synthetic data. It demonstrates confirmed validation and review states without reproducing a live system.*
-
-- Reporting dates must match the selected year and month.
-- Downloaded files must exist and be non-empty.
-- ZIP archives are integrity-tested and checked for unsafe extraction paths.
-- Employee error pages are paginated with repeated-page detection.
-- Lookup identifiers are normalized before matching.
-- Birth and employment dates must match the expected date shape before form filling.
-- Missing matches and duplicate source matches are surfaced in the control sheet rather than silently resolved.
-- User confirmation gates employee registration, deletion, and safe stopping.
-
-## Technology
-
-- **Python** for workflow orchestration, validation, logging, and subprocess isolation.
-- **Playwright** for persistent-browser automation, DOM-based selectors, downloads, status polling, and multi-tab handling.
-- **openpyxl** for Excel matching, workbook generation, formatting, filters, and frozen headers.
-- **Windows Credential Manager via keyring** for retrieving a stored credential without embedding it in the scripts.
-- **Batch launchers** for operator-friendly Windows execution.
-
-## Human review remains essential
-
-The authorized user still owns authentication, CAPTCHA and OTP entry, review of prepared files, employee-record approval, interpretation of unmatched data, and any final decision to submit or delete a list. The tool is an operational assistant, not a tax-calculation engine, legal-compliance validator, or unattended filing service.
-
-## Synthetic walkthrough
-
-See [docs/workflow.md](guide-workflow.md) for a fictional end-to-end scenario using identifiers such as `EMP-001`.
-
+Only documentation and synthetic visuals are public. No source code, live portal screenshots, or actual employee records are included.
