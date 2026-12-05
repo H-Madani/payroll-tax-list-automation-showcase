@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic review workbook preview</title>
+  <desc id="desc">Illustrative Excel-like preview with New Employees and Error Control tabs using synthetic employee references.</desc>
+  <rect width="1200" height="700" fill="#eaf1f5"/>
+  <rect x="45" y="40" width="1110" height="620" rx="22" fill="#fff" stroke="#b8cad7"/>
+  <rect x="45" y="40" width="1110" height="68" rx="22" fill="#176b55"/>
+  <circle cx="82" cy="74" r="9" fill="#bfe7d8"/><circle cx="110" cy="74" r="9" fill="#bfe7d8"/><circle cx="138" cy="74" r="9" fill="#bfe7d8"/>
+  <text x="180" y="82" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#fff">Review workbook — synthetic preview</text>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="80" y="142" width="1040" height="48" fill="#1f4e78"/><g fill="#fff" font-size="15" font-weight="700"><text x="98" y="172">Reference</text><text x="255" y="172">Birth date</text><text x="430" y="172">Employment date</text><text x="650" y="172">List ref.</text><text x="805" y="172">Error page</text><text x="965" y="172">Repeats</text></g>
+    <g font-size="16" fill="#19384f">
+      <rect x="80" y="190" width="1040" height="55" fill="#f7fbfd"/><text x="98" y="224" font-weight="700">EMP-001</text><text x="255" y="224">Valid</text><text x="430" y="224">Valid</text><text x="650" y="224">LIST-A</text><text x="805" y="224">1</text><text x="965" y="224">1</text>
+      <rect x="80" y="245" width="1040" height="55" fill="#edf4f8"/><text x="98" y="279" font-weight="700">EMP-002</text><text x="255" y="279">Valid</text><text x="430" y="279" fill="#9a650f" font-weight="700">Missing</text><text x="650" y="279">LIST-A</text><text x="805" y="279">1</text><text x="965" y="279">1</text>
+    </g>
+    <rect x="80" y="340" width="1040" height="48" fill="#1f4e78"/><g fill="#fff" font-size="15" font-weight="700"><text x="98" y="370">Reference</text><text x="300" y="370">Match status</text><text x="545" y="370">Source rows</text><text x="760" y="370">Error note</text></g>
+    <g font-size="16" fill="#19384f">
+      <rect x="80" y="388" width="1040" height="55" fill="#f7fbfd"/><text x="98" y="422" font-weight="700">EMP-001</text><text x="300" y="422">Matched</text><text x="565" y="422">1</text><text x="760" y="422">Ready for review</text>
+      <rect x="80" y="443" width="1040" height="55" fill="#edf4f8"/><text x="98" y="477" font-weight="700">EMP-003</text><text x="300" y="477" fill="#a33737" font-weight="700">Not found</text><text x="565" y="477">0</text><text x="760" y="477">Manual investigation</text>
+    </g>
+    <rect x="80" y="570" width="185" height="44" rx="8" fill="#fff" stroke="#176b55" stroke-width="2"/><text x="103" y="598" font-size="16" font-weight="700" fill="#176b55">New Employees</text>
+    <rect x="275" y="570" width="175" height="44" rx="8" fill="#176b55"/><text x="300" y="598" font-size="16" font-weight="700" fill="#fff">Error Control</text>
+    <text x="745" y="598" font-size="14" font-weight="700" fill="#557185">ILLUSTRATIVE MOCKUP • SYNTHETIC DATA</text>
+  </g>
+</svg>

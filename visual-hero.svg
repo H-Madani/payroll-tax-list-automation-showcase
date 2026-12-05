@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Payroll Tax List Automation portfolio hero</title>
+  <desc id="desc">Illustrative mockup using synthetic data, showing file preparation, validation, reconciliation, and human review.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071b33"/><stop offset="1" stop-color="#123d63"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#27d3b2"/><stop offset="1" stop-color="#64a8ff"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#00101e" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="80" r="220" fill="#245b87" opacity=".28"/>
+  <circle cx="100" cy="590" r="260" fill="#0a6c72" opacity=".20"/>
+  <text x="70" y="95" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#66e0c3">PORTFOLIO CASE STUDY</text>
+  <text x="70" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="800" fill="#ffffff">Payroll Tax List</text>
+  <text x="70" y="225" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="800" fill="#ffffff">Automation</text>
+  <text x="70" y="278" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#c6d9ea">Python orchestration • Browser automation • Excel reconciliation</text>
+  <g filter="url(#shadow)">
+    <rect x="70" y="340" width="245" height="145" rx="18" fill="#ffffff" opacity=".98"/>
+    <rect x="355" y="340" width="245" height="145" rx="18" fill="#ffffff" opacity=".98"/>
+    <rect x="640" y="340" width="245" height="145" rx="18" fill="#ffffff" opacity=".98"/>
+    <rect x="925" y="340" width="205" height="145" rx="18" fill="#ffffff" opacity=".98"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="100" y="385" font-size="17" font-weight="700" fill="#18405e">01 • PREPARE</text>
+    <text x="100" y="420" font-size="24" font-weight="800" fill="#09253e">Two file packages</text>
+    <text x="100" y="452" font-size="16" fill="#526b80">Archive checks + extraction</text>
+    <text x="385" y="385" font-size="17" font-weight="700" fill="#18405e">02 • PROCESS</text>
+    <text x="385" y="420" font-size="24" font-weight="800" fill="#09253e">Status monitoring</text>
+    <text x="385" y="452" font-size="16" fill="#526b80">Controlled browser workflow</text>
+    <text x="670" y="385" font-size="17" font-weight="700" fill="#18405e">03 • RECONCILE</text>
+    <text x="670" y="420" font-size="24" font-weight="800" fill="#09253e">Error workbook</text>
+    <text x="670" y="452" font-size="16" fill="#526b80">Matched + exception sheets</text>
+    <text x="955" y="385" font-size="17" font-weight="700" fill="#18405e">04 • REVIEW</text>
+    <text x="955" y="420" font-size="24" font-weight="800" fill="#09253e">Human review</text>
+    <text x="955" y="452" font-size="16" fill="#526b80">Explicit checkpoints</text>
+  </g>
+  <path d="M315 412h40M600 412h40M885 412h40" stroke="url(#accent)" stroke-width="8" stroke-linecap="round"/>
+  <rect x="70" y="540" width="365" height="42" rx="21" fill="#0d2b45" stroke="#5d809a"/>
+  <text x="92" y="567" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#d5e5f0">ILLUSTRATIVE MOCKUP • SYNTHETIC DATA</text>
+</svg>
+

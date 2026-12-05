@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="780" viewBox="0 0 1400 780" role="img" aria-labelledby="title desc">
+  <title id="title">Verified payroll automation workflow</title>
+  <desc id="desc">Illustrative workflow diagram with synthetic labels from period input through file preparation, portal processing, reconciliation, and human review.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0l10 5-10 5z" fill="#4b6f8c"/></marker></defs>
+  <rect width="1400" height="780" fill="#f4f8fb"/>
+  <text x="60" y="70" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" fill="#102e46">Verified workflow</text>
+  <text x="60" y="104" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#547086">Illustrative mockup • Synthetic data • No live-system screenshot</text>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <g transform="translate(60 165)"><rect width="260" height="120" rx="18" fill="#102e46"/><text x="25" y="42" font-size="15" font-weight="700" fill="#55dfbd">STEP 1</text><text x="25" y="76" font-size="24" font-weight="800" fill="#fff">Run parameters</text><text x="25" y="102" font-size="15" fill="#bdd0df">Period + date-shape checks</text></g>
+    <g transform="translate(390 165)"><rect width="260" height="120" rx="18" fill="#fff" stroke="#9db5c8" stroke-width="2"/><text x="25" y="42" font-size="15" font-weight="700" fill="#27688d">STEP 2</text><text x="25" y="76" font-size="24" font-weight="800" fill="#102e46">Prepare files</text><text x="25" y="102" font-size="15" fill="#547086">Download, verify, extract</text></g>
+    <g transform="translate(720 165)"><rect width="260" height="120" rx="18" fill="#fff" stroke="#9db5c8" stroke-width="2"/><text x="25" y="42" font-size="15" font-weight="700" fill="#27688d">STEP 3</text><text x="25" y="76" font-size="24" font-weight="800" fill="#102e46">Human sign-in</text><text x="25" y="102" font-size="15" fill="#547086">Credentials + CAPTCHA + OTP</text></g>
+    <g transform="translate(1050 165)"><rect width="290" height="120" rx="18" fill="#fff" stroke="#9db5c8" stroke-width="2"/><text x="25" y="42" font-size="15" font-weight="700" fill="#27688d">STEP 4</text><text x="25" y="76" font-size="24" font-weight="800" fill="#102e46">Portal processing</text><text x="25" y="102" font-size="15" fill="#547086">Attach files + status checks</text></g>
+    <g transform="translate(1050 430)"><rect width="290" height="120" rx="18" fill="#fff" stroke="#9db5c8" stroke-width="2"/><text x="25" y="42" font-size="15" font-weight="700" fill="#27688d">STEP 5</text><text x="25" y="76" font-size="24" font-weight="800" fill="#102e46">Read WH errors</text><text x="25" y="102" font-size="15" fill="#547086">Paginate + prevent repeats</text></g>
+    <g transform="translate(720 430)"><rect width="260" height="120" rx="18" fill="#fff" stroke="#9db5c8" stroke-width="2"/><text x="25" y="42" font-size="15" font-weight="700" fill="#27688d">STEP 6</text><text x="25" y="76" font-size="24" font-weight="800" fill="#102e46">Reconcile Excel</text><text x="25" y="102" font-size="15" fill="#547086">Matched + control sheets</text></g>
+    <g transform="translate(390 430)"><rect width="260" height="120" rx="18" fill="#fff" stroke="#9db5c8" stroke-width="2"/><text x="25" y="42" font-size="15" font-weight="700" fill="#27688d">STEP 7</text><text x="25" y="76" font-size="24" font-weight="800" fill="#102e46">Review records</text><text x="25" y="102" font-size="15" fill="#547086">Pre-fill; person registers</text></g>
+    <g transform="translate(60 430)"><rect width="260" height="120" rx="18" fill="#e8fff8" stroke="#28a98a" stroke-width="2"/><text x="25" y="42" font-size="15" font-weight="700" fill="#17735e">STEP 8</text><text x="25" y="76" font-size="24" font-weight="800" fill="#102e46">Confirm retry</text><text x="25" y="102" font-size="15" fill="#547086">DELETE gate or safe stop</text></g>
+  </g>
+  <path d="M320 225h70M650 225h70M980 225h70M1195 285v145M1050 490h-70M720 490h-70M390 490h-70" fill="none" stroke="#4b6f8c" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M190 550v95h1005v-95" fill="none" stroke="#28a98a" stroke-width="4" stroke-dasharray="10 9" marker-end="url(#arrow)"/>
+  <text x="570" y="680" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#17735e">Retry only when errors remain and deletion is explicitly confirmed</text>
+  <rect x="60" y="714" width="364" height="38" rx="19" fill="#fff" stroke="#9db5c8"/>
+  <text x="80" y="739" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#35586f">ILLUSTRATIVE MOCKUP • SYNTHETIC DATA</text>
+</svg>
